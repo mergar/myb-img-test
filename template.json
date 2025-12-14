@@ -1,0 +1,7 @@
+{
+  "imgsize": "20g",
+  "ram": "4g",
+  "cpus": 2,
+  "image": "%%IMAGE%%",
+  "pubkey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJW9q4NkUjx+jjsuGB7ICNoATJFWvOnN0Q0JhJd7/DD/ k1@mother.my.domain"
+}
